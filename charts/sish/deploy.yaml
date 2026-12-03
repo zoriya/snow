@@ -21,6 +21,7 @@ spec:
             - --bind-random-subdomains=false
             - --bind-random-ports=false
             - --tcp-aliases=true
+            - --bind-random-aliases=false
           ports:
             - name: ssh
               containerPort: 22
