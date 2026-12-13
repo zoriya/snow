@@ -17,7 +17,7 @@ spec:
           restartPolicy: OnFailure
           containers:
             - name: ytdlp
-              image: jauderho/yt-dlp:2026.12.06
+              image: jauderho/yt-dlp:2026.12.12
               workingDir: /work
               command: [/app/ytdlp-sync.sh]
               env:
