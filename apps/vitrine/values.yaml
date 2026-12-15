@@ -1,0 +1,29 @@
+publicUrl: https://vitrine.sdg.moe
+contentUrl: https://vitrine-content.sdg.moe
+
+existingSecret: vitrine
+
+auth:
+  passwordLogin: false
+
+oidc:
+  issuer: https://authentik.sdg.moe/application/o/vitrine/
+  clientId: vitrine
+  name: authentik
+  adminGroups: admins
+  autoRedirect: true
+
+persistence:
+  enabled: false
+
+ingress:
+  enabled: true
+  className: cilium
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt
+    acme.cert-manager.io/http01-edit-in-place: "true"
+  tls:
+    - secretName: vitrine-tls
+      hosts:
+        - vitrine.sdg.moe
+        - vitrine-content.sdg.moe

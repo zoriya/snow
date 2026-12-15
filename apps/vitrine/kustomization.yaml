@@ -1,0 +1,33 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+helmCharts:
+  - repo: oci://ghcr.io/qjoly/charts
+    name: vitrine
+    releaseName: vitrine
+    namespace: vitrine
+    version: 0.2.0
+    valuesFile: values.yaml
+
+resources:
+  - database.yaml
+  - secret.yaml
+
+patches:
+  # the chart has no extraVolumes
+  - target:
+      kind: Deployment
+      name: vitrine
+    patch: |-
+      - op: add
+        path: /spec/template/spec/volumes/-
+        value:
+          name: postgres-cert
+          secret:
+            secretName: postgres-vitrine
+            defaultMode: 0640
+      - op: add
+        path: /spec/template/spec/containers/0/volumeMounts/-
+        value:
+          name: postgres-cert
+          mountPath: /pg

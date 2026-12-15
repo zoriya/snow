@@ -55,3 +55,6 @@ spec:
     - name: uta
       login: true
       disablePassword: true
+    - name: vitrine
+      login: true
+      disablePassword: true
