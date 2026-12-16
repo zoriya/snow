@@ -1,7 +1,7 @@
 # fork with vitrine.embedURL, until https://github.com/qjoly/vitrine accepts it
 image:
   repository: ghcr.io/zoriya/vitrine
-  tag: sha-21ff3da
+  tag: sha-b6c55ed
 
 publicUrl: https://vitrine.sdg.moe
 contentUrl: https://vitrine-content.sdg.moe
