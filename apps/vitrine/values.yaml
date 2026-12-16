@@ -1,7 +1,7 @@
 # fork with the canvas kind, until https://github.com/qjoly/vitrine accepts it
 image:
   repository: ghcr.io/zoriya/vitrine
-  tag: sha-a0f2755
+  tag: sha-b5ebd0c
 
 publicUrl: https://vitrine.sdg.moe
 contentUrl: https://vitrine-content.sdg.moe
