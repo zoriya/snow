@@ -1,7 +1,7 @@
-# fork with the canvas kind, until https://github.com/qjoly/vitrine accepts it
+# fork with MCP events, until https://github.com/qjoly/vitrine/pull/74 is released
 image:
   repository: ghcr.io/zoriya/vitrine
-  tag: sha-565b802
+  tag: sha-8380f64
 
 publicUrl: https://vitrine.sdg.moe
 contentUrl: https://vitrine-content.sdg.moe
