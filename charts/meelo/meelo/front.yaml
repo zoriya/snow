@@ -13,7 +13,7 @@ spec:
     spec:
       containers:
       - name: front
-        image: arthichaud/meelo-front:v3.13.2
+        image: arthichaud/meelo-front:3.13.3
         ports:
         - name: http
           containerPort: 3000
